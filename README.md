@@ -1,10 +1,4 @@
 ## Laravel Filament Blog
-
-Belajar membuat Blog menggunakan Laravel Filament.
-Dibuat oleh Moriz.
-
-Youtube Bareng Moriz : https://www.youtube.com/@barengmoriz.
-
 ## Kebutuhan
 
 -   PHP >= 8.2
